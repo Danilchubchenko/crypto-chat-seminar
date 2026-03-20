@@ -1,0 +1,2 @@
+const gigaAuth = 'MDE5ZDBjYTgtM2EyMy03MjQ0LTg4MTEtZmZhMTEwNWM3OWExOjVjODg1MDQ5LTJiOTAtNDk4NC1iZGU1LWViYWViNWU3ODM2OA==';
+module.exports = { gigaAuth };
